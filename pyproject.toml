@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ies-hash"
+version = "1.0.0"
+description = "Content-based hashing for IES photometric files"
+readme = "README.md"
+authors = [
+    { name = "Photometrics AI", email = "dev@photometrics.ai" }
+]
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ies_hash"]

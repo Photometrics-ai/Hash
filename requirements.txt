@@ -1,0 +1,14 @@
+# IES Content-Based Caching System Dependencies
+
+# Core dependencies
+numpy>=1.20.0
+torch>=1.9.0
+
+# Optional: IES parsing libraries (choose one)
+# python-ies>=0.1.0
+# python-ies-parser>=1.0.0
+# OR implement your own parser
+
+# Development/testing
+# pytest>=7.0.0
+# pytest-cov>=3.0.0
